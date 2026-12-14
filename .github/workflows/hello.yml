@@ -1,0 +1,21 @@
+ # Workflows
+# Should Have Name
+name: Hello
+
+# on tells when workflo will run-na
+on: 
+  workflow_dispatch: 
+
+ #Jobs
+#Should be inside the workflow
+jobs:
+    say-hello:
+      runs-on: ubuntu-latest
+      steps:
+        - name: Say Hello to Everyone 
+          run: echo "Hello Everyone"
+
+ 
+ 
+
+ 
